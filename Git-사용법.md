@@ -16,3 +16,6 @@ git log
 
 ### 현재 변경상태보기
 git status
+
+### github에 밀어넣기
+git push 
