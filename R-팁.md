@@ -7,4 +7,6 @@
 ### google vis
 - google vis 잘보여주는 예제
   [ https://cran.r-project.org/web/packages/googleVis/vignettes/googleVis_examples.html](https://cran.r-project.org/web/packages/googleVis/vignettes/googleVis_examples.html)
+- 한국지도를 활용한 사례를 보여주는 블로그
+  [https://m.blog.naver.com/PostView.nhn?blogId=goldenezkang&logNo=220059447989&proxyReferer=https:%2F%2Fwww.google.com%2F]https://m.blog.naver.com/PostView.nhn?blogId=goldenezkang&logNo=220059447989&proxyReferer=https:%2F%2Fwww.google.com%2F
 
