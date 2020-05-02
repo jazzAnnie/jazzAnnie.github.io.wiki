@@ -1,3 +1,5 @@
+### 실무 관련 책
+- 공개된 책[https://thebook.io/006723/ch02/03/06-1/](https://thebook.io/006723/ch02/03/06-1/)
 ### ggplot
 - ggplot 잘 설명한 블로그
   [https://tariat.tistory.com/669](https://tariat.tistory.com/669)
