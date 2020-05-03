@@ -1,5 +1,6 @@
-### 실무 관련 책
-- 공개된 책[https://thebook.io/006723/ch02/03/06-1/](https://thebook.io/006723/ch02/03/06-1/)
+### 라이브러리
+- CRAN [https://www.rdocumentation.org](https://www.rdocumentation.org)
+- 실무공개된 책[https://thebook.io/006723/ch02/03/06-1/](https://thebook.io/006723/ch02/03/06-1/)
 
 ### 데이터타입
 - 팩터와 level [https://jeongchul.tistory.com/491](https://jeongchul.tistory.com/491)
