@@ -16,3 +16,5 @@
 - 한국지도를 활용한 사례를 보여주는 블로그
   [https://m.blog.naver.com/PostView.nhn?blogId=goldenezkang&logNo=220059447989&proxyReferer=https:%2F%2Fwww.google.com%2F](https://m.blog.naver.com/PostView.nhn?blogId=goldenezkang&logNo=220059447989&proxyReferer=https:%2F%2Fwww.google.com%2F)
 
+### 워드 클라우드
+- KoNLP로 워드 클라우드 만들기 잘 설명한 블로그[https://blog.naver.com/kongsam/221592507294](https://blog.naver.com/kongsam/221592507294)
