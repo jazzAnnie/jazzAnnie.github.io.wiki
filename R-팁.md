@@ -18,3 +18,4 @@
 
 ### 워드 클라우드
 - KoNLP로 워드 클라우드 만들기 잘 설명한 블로그[https://blog.naver.com/kongsam/221592507294](https://blog.naver.com/kongsam/221592507294)
+- R은 아니지만 워드 클라우드 만들어주는 페이지 [http://wordcloud.kr](http://wordcloud.kr)
