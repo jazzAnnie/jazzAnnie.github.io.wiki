@@ -17,6 +17,6 @@
   [https://m.blog.naver.com/PostView.nhn?blogId=goldenezkang&logNo=220059447989&proxyReferer=https:%2F%2Fwww.google.com%2F](https://m.blog.naver.com/PostView.nhn?blogId=goldenezkang&logNo=220059447989&proxyReferer=https:%2F%2Fwww.google.com%2F)
 
 ### 워드 클라우드
-- KoNLP로 워드 클라우드 만들기 잘 설명한 블로그[https://blog.naver.com/kongsam/221592507294](https://blog.naver.com/kongsam/221592507294)
-- R은 아니지만 워드 클라우드 만들어주는 페이지 [http://wordcloud.kr](http://wordcloud.kr)
-- 네이버 검색해서 가져오기 블로그(http://blog.naver.com/PostView.nhn?blogId=nife0719&logNo=221342314551&parentCategoryNo=&categoryNo=30&viewDate=&isShowPopularPosts=false&from=postView)
+- [KoNLP로 워드 클라우드 만들기 잘 설명한 블로그](https://blog.naver.com/kongsam/221592507294)
+- [R은 아니지만 워드클라우드 만들어주는 페이지](http://wordcloud.kr)
+- [네이버검색 크롤링 설명 블로그: 베어베어스님](http://blog.naver.com/PostView.nhn?blogId=nife0719&logNo=221342314551&parentCategoryNo=&categoryNo=30&viewDate=&isShowPopularPosts=false&from=postView)
