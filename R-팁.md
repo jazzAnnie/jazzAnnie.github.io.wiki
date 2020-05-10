@@ -26,3 +26,5 @@
 - [R princomp 함수실행을 설명한 블로그](https://kmrho1103.tistory.com/tag/princomp)
 - [PCA의 원리를 설명한 블로그](https://m.blog.naver.com/PostView.nhn?blogId=sw4r&logNo=221031465518&proxyReferer=https:%2F%2Fwww.google.com%2F)
 - [eigenvector와 연계하여 설명한 블로그](https://blog.naver.com/je1206/220818602286)
+- [공분산행렬, 상관계수 행렬 설명한 홈페이지](https://datascienceschool.net/view-notebook/4cab41c0d9cd4eafaff8a45f590592c5/)
+  : PCA에서는 상관계수 행렬을 주로 사용) 
