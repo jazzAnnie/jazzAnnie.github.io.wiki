@@ -21,3 +21,6 @@
 - [워드클라우드 생성기](http://wordcloud.kr)
 - [네이버검색 크롤링 설명 블로그: 베어베어스님](http://blog.naver.com/PostView.nhn?blogId=nife0719&logNo=221342314551&parentCategoryNo=&categoryNo=30&viewDate=&isShowPopularPosts=false&from=postView)
 - [보통명사 추출하는 설명 블로그: 가벼운블로그님](https://lightblog.tistory.com/56?category=733817)
+
+### PCA(Principal Component Analysis)
+- [R princomp 설명한 블로그](https://kmrho1103.tistory.com/tag/princomp)
