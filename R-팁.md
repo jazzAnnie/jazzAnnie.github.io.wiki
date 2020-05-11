@@ -37,4 +37,10 @@
 - MA(Moving Average model) 이동 평균 모형
   - 현 시점의 자료를 유한개의 백색잡음의 선형결합으로 표현되었기 때문에 항상 정상성을 만족: 정상성 가정 불필요
   - 백색잡음(White noise process): 대표적 정상 시계열, 시계열 분석에서는 오차항을 의미
-  - 백색잡음 a_t는 독립이고, 같은 분포를 따르며 평균이 0이고 분산이 simga^2_a인 확률변수 a_t = iid(0, sigma^2_a)
+  - 백색잡음 a_t는 독립이고, 같은 분포를 따르며 평균이 0이고 분산이 sigma^2_a인 확률변수 a_t = iid(0, sigma^2_a)
+- ARIMA(AR Integrated MA) 자기회귀 누적이동평균모형
+  - 대부분의 많은 시계열 자료가 ARIMA 따름, 기본적으로 비정상 시계열 모형이므로 차분이나 변환을 통해 AR이나 MA, ARMA로 정상화
+  - ARIMA(p, d, q): p는 AR모수, q는 MA모수, d: ARIMA에서 ARMA로 정상화할때 몇번이나 차분을 했는지 의미
+    d=0이면 ARMA(p, q) 
+ - 분해 시계열: 시계열에 연향을 주는 일반적인 요인을 시계열에서 분리해 분석하는 방법
+   - 추세요인(Trend factor), 계절요인(seasonal), 순환요인(Cyclical), 불규칙요인(Irregular)
