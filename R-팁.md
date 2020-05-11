@@ -34,3 +34,7 @@
 - AR(AutoRegressive model) 자기 회귀 모형
   - 현 시점의 자료가 p시점 전의 유한개의 과거 자료로 설명될 수 있다는 의미 AR(p)모형
   - ACP(Auto-Correlation Function), PACT(Partial ACP) 로 식별
+- MA(Moving Average model) 이동 평균 모형
+  - 현 시점의 자료를 유한개의 백색잡음의 선형결합으로 표현되었기 때문에 항상 정상성을 만족: 정상성 가정 불필요
+  - 백색잡음(White noise process): 대표적 정상 시계열, 시계열 분석에서는 오차항을 의미
+  - 백색잡음 a_t는 독립이고, 같은 분포를 따르며 평균이 0이고 분산이 simga^2_a인 확률변수 a_t = iid(0, sigma^2_a)
