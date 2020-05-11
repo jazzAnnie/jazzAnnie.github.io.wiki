@@ -24,3 +24,13 @@
 - [eigenvector와 연계하여 설명한 블로그](https://blog.naver.com/je1206/220818602286)
 - [공분산행렬, 상관계수 행렬 설명한 홈페이지](https://datascienceschool.net/view-notebook/4cab41c0d9cd4eafaff8a45f590592c5/)
   : PCA에서는 상관계수 행렬을 주로 사용) 
+
+## 시계열 모형
+- 정상성(Stationary): 평균이 일정, 분선이 시점의 의존하지 않음, 공분산은 단지 시차에만 의존, 시점자체 의존하지 않음
+- 비정상 시계열: 정상 시계열로 변환하여 분석 수행
+  - 자료의 이상점(Outlier) 제거, 개입(Intervention)은 회귀분석
+  - 추세가 보이는 자료(평균이 일정하지 않음): 차분(Difference)를 이용하여 정상 시계열로 변환
+  - 시간에 따라 분산이 일정하지 않은 경우: 변환(Transformation)을 통해 정상 시계열 변환
+- AR(AutoRegressive model) 자기 회귀 모형
+  - 현 시점의 자료가 p시점 전의 유한개의 과거 자료로 설명될 수 있다는 의미 AR(p)모형
+  - ACP(Auto-Correlation Function), PACT(Partial ACP) 로 식별
