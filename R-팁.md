@@ -18,6 +18,30 @@
 - [네이버검색 크롤링 설명 블로그: 베어베어스님](http://blog.naver.com/PostView.nhn?blogId=nife0719&logNo=221342314551&parentCategoryNo=&categoryNo=30&viewDate=&isShowPopularPosts=false&from=postView)
 - [보통명사 추출하는 설명 블로그: 가벼운블로그님](https://lightblog.tistory.com/56?category=733817)
 
+### Code
+- CSV파일 불러오기 <br>
+`
+  data1 <- read.table("D:\\DATA\\\example.csv", header=T, sep=",")
+`
+- txt파일 불러오기<br>
+`
+data2<- read.table("D:\\DATA\\\example.txt")
+`
+- 엑셀(xls/xlsx)파일 불러오기<br>
+`
+data2<- read.table("D:\\DATA\\\example.txt")
+`
+- 엑셀이 없으면<br>
+`
+library(RDBC)
+new <- odbcConnectExcel("c:\\data\\mydata") # 확장자가 생략되어 있음을 주의
+yourdata <- sqlFetch(new, "Sheet1") # 시트명은 대소문자 구분
+close(new)
+`
+
+
+
+
 ### PCA(Principal Component Analysis)
 - [R princomp 함수실행을 설명한 블로그](https://kmrho1103.tistory.com/tag/princomp)
 - [PCA의 원리를 설명한 블로그](https://m.blog.naver.com/PostView.nhn?blogId=sw4r&logNo=221031465518&proxyReferer=https:%2F%2Fwww.google.com%2F)
