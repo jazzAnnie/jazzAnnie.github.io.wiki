@@ -89,4 +89,5 @@ close(new)
 - [Confusion matrix 조대협님의 블로그](https://bcho.tistory.com/tag/혼동%20행렬)
 
 ## 의사결정나무 분석
-- [잘 설명한 블로그](https://m.blog.naver.com/PostView.nhn?blogId=pmw9440&logNo=221591538223&proxyReferer=https:%2F%2Fwww.google.com%2F)
+- [잘 설명한 블로그: 아이리스님](https://m.blog.naver.com/PostView.nhn?blogId=pmw9440&logNo=221591538223&proxyReferer=https:%2F%2Fwww.google.com%2F)
+- [충북대학교 자료](http://contents2.kocw.or.kr/KOCW/document/2017/chungbuk/najonghwa/6.pdf)
