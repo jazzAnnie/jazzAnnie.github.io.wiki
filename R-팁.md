@@ -33,16 +33,9 @@ data2 <- read.table("D:\\DATA\\\example.txt", sep="\t")
 `
 - 엑셀(xls/xlsx)파일 불러오기<br>
 `
-data2<- read.table("D:\\DATA\\\example.txt")
+library(readxl)
+sch_list <-readxl::read_excel(path="./Downloads/2019_2nd_1.xlsx", sheet=1, col_names=TRUE)
 `
-- 엑셀이 없으면<br>
-`
-library(RDBC)
-new <- odbcConnectExcel("c:\\data\\mydata") # 확장자가 생략되어 있음을 주의
-yourdata <- sqlFetch(new, "Sheet1") # 시트명은 대소문자 구분
-close(new)
-`
-
 
 
 
