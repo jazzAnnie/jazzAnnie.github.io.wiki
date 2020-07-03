@@ -33,7 +33,7 @@ data2 <- read.table("D:\\DATA\\\example.txt", sep="\t")
 `
 - 엑셀(xls/xlsx)파일 불러오기<br>
 `
-library(readxl)
+library(readxl) <br>
 sch_list <-readxl::read_excel(path="./Downloads/2019_2nd_1.xlsx", sheet=1, col_names=TRUE)
 `
 
